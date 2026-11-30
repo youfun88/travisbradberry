@@ -271,6 +271,7 @@ img { display: block; max-width: 100%; }
 }
 .about-hero .role { margin-top: 0.6rem; font-size: 1.05rem; color: var(--teal); font-weight: 600; }
 .about-hero p { margin-top: 1.3rem; color: var(--ink-soft); font-size: 1.1rem; }
+.about-hero .book-facts { font-size: .95rem; opacity: .85; }
 
 /* breadcrumb trail (non-home pages) */
 .breadcrumb { margin-bottom: 1.6rem; font-size: 0.85rem; color: var(--ink-soft); }
