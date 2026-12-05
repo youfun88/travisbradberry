@@ -100,7 +100,7 @@ document.querySelector('.tab-close').addEventListener('click',function(){
 <h1>待審閱的網站更新 · Drafts for review</h1>
 <p lang="zh-Hant">這裡是給 Yufan 審閱的 Travis Bradberry 網站內容更新。這個頁面不會從網站連過來，也不會被搜尋引擎收錄。您同意之前，任何內容都不會上線。請用每個草稿下方的按鈕同意或要求修改。</p>
 <p lang="en">Website content updates for Travis Bradberry, for Yufan to review. Not linked from the site and not indexed. Nothing goes live until you approve it. Use the buttons under each draft to approve or request changes.</p>
-<p class="updated"><span lang="zh-Hant">更新日期：2026-12-05</span><span lang="en">Updated 2026-12-05.</span></p>
+<p class="updated"><span lang="zh-Hant">更新日期：2026-12-06</span><span lang="en">Updated 2026-12-06.</span></p>
 <p class="rv-admin-note"><a href="https://admin.shiptolive.com/marketing/travisbradberry/review" target="_blank" rel="noopener"><span lang="zh-Hant">新文章請到「審閱文章」頁面預覽和同意</span><span class="rv-sep"> · </span><span lang="en">New articles: review them on the Review articles page</span></a></p>
 
 <!-- review-ui (/pending/review-ui.js + .css, shared by /pending and /pending/yufan):
@@ -140,17 +140,33 @@ Item markup (copy for each page edit; data-item must equal the board title exact
 <p lang="zh-Hant">隨時都可以在這裡告訴我們想改什麼，例如文字、聯絡方式或新的內容。系統每天處理一次：簡單的修改會直接更新，較大的內容會先放到這頁讓您確認。</p><p lang="en">Tell us anything you'd like changed. It's handled once a day: simple edits go live, and bigger content comes back here for your OK first.</p>
 </details>
 <div class="item" data-item="Questions" data-type="question" data-status="review">
-<h3><span lang="zh-Hant">幾個只有 Travis 那邊知道的事實</span><span lang="en">A few facts only Travis's side knows</span></h3>
-<p lang="zh-Hant">網站只能寫已經在網站上的事實。下面這些能讓書籍頁和作者頁更完整，AI 也更容易引用。請在下面回覆（知道幾題就答幾題）。</p>
-<p lang="en">The site may only state facts it already has. These would make the book page and the author page fuller and easier for AI to cite. Answer whichever you know below.</p>
-<p lang="zh-Hant">謝謝 11 月 26 日的回覆。已經用上的：可以寫出共同作者 Jean Greaves（第 1 題）、出版資料（第 2 題，我們從零售網站查到，見下面書籍頁的項目）、測驗密碼只能用一次（第 4 題）。這些都放進下面兩個草稿，等您同意。還剩下這幾題：</p>
-<p lang="en">Thanks for the answers on Nov 26. Used so far: naming Jean Greaves as coauthor (1), the publishing details (2, found on retailer listings, see the book page item below), and the single-use test passcode (4). They are in the two drafts below, waiting for your OK. Still open:</p>
+<h3><span lang="zh-Hant">只有 Travis 那邊知道的事實</span><span lang="en">A fact only Travis's side knows</span></h3>
+<p lang="zh-Hant">謝謝 12 月 5 日的回覆。Amazon 網址（第 1 題）放進下面的書籍頁項目；Instagram（第 3 題）加進首頁和 About 頁的結構化資料（Yufan 的技術項目，下次更新時上線）；演講只接受朋友介紹（第 4 題）放進下面的 About 頁項目。只剩一題：</p>
+<p lang="en">Thanks for the answers on Dec 5. The Amazon link (1) is in the book page item below; the Instagram account (3) goes into the structured data on Home and About (Yufan's technical items, live at the next update); speaking by referral only (4) is in the About item below. One question left:</p>
 <ol class="q">
-<li><span lang="zh-Hant">購買連結用 Amazon：請貼上 The New Emotional Intelligence 在 Amazon 的商品頁網址（精裝本，ISBN 9798218589660）。我們這邊打不開 Amazon，不想猜網址。</span><span lang="en">Buy link on Amazon: please paste the Amazon product page URL for The New Emotional Intelligence (hardcover, ISBN 9798218589660). Amazon blocks our fetches, and we would rather not guess the link.</span></li>
 <li><span lang="zh-Hant">網站說 Travis 是「award-winning」，是哪個獎？（您說會問 Travis，不急。）</span><span lang="en">The site says "award-winning": which award? (You said you are asking Travis; no rush.)</span></li>
-<li><span lang="zh-Hant">換個說法：網站的結構化資料（給 Google 和 AI 看的隱藏資料）可以列出 Travis 在其他網站的官方帳號，讓它們確認是同一個人。現在只列了 LinkedIn 和 Wikidata。Travis 有沒有官方的 Facebook、X（Twitter）、Instagram、YouTube 或 Amazon 作者頁？有的話請貼網址，沒有就回「沒有」。</span><span lang="en">Put another way: the site's structured data (hidden data that Google and AI read) can list Travis's official accounts on other sites, so they can tell it is the same person. Right now it lists LinkedIn and Wikidata only. Does Travis have an official Facebook, X (Twitter), Instagram, YouTube or Amazon author page? Paste the URLs, or reply "none".</span></li>
-<li><span lang="zh-Hant">Travis 現在還接受演講邀約嗎？想邀請他演講的人應該聯絡誰（網址或 email）？（您說在等 Travis 回覆。）</span><span lang="en">Does Travis still accept speaking invitations, and who should event organizers contact (a URL or email)? (You said you are waiting on Travis.)</span></li>
 </ol>
+</div>
+
+<div class="item" data-item="Book page: add a Buy on Amazon link" data-type="update" data-page="The New Emotional Intelligence (book page)" data-page-zh="書籍頁" data-status="review">
+<h3><span lang="zh-Hant">書籍頁：加上「Buy on Amazon」購買按鈕</span><span lang="en">Book page: add a Buy on Amazon link</span></h3>
+<p lang="zh-Hant">來自您 12 月 5 日對第 1 題的回覆（Amazon 商品頁）。書籍頁現在沒有任何購買連結：在 Google 搜尋書名的人（「the new emotional intelligence」近 28 天 144 次曝光，排名 4.5）到了頁面卻不知道去哪裡買。這裡在出版資料下面加一個按鈕，在新分頁打開 Amazon；結構化資料裡這本書也加上 Amazon 頁面（sameAs），讓 Google 和 AI 確認是同一本書。兩處各自獨立，可以只同意其中一處。</p>
+<p lang="en">From your Dec 5 answer to question 1 (the Amazon product page). The book page has no buy link today: people who search the title on Google ("the new emotional intelligence", 144 impressions in 28 days, position 4.5) land there with nowhere to buy. This adds a button under the publishing details that opens Amazon in a new tab, and adds the Amazon page to the book's structured data (sameAs) so Google and AI can match the listing to this book. The two changes stand on their own; you can keep either one.</p>
+<ul>
+<li data-pair="1"><strong lang="zh-Hant">位置：書籍頁頂部，出版資料那行下面</strong><strong lang="en">Where: top of the book page, under the publishing details line</strong><span class="ba was"><b>Before</b>Hardcover, 368 pages. Published May 13, 2025 by Bruyere Publishing. ISBN 979-8-218-58966-0.</span><span class="ba now"><b>After</b>Hardcover, 368 pages. Published May 13, 2025 by Bruyere Publishing. ISBN 979-8-218-58966-0. [Buy on Amazon] (button, opens https://www.amazon.com/New-Emotional-Intelligence-Travis-Bradberry/dp/B0DVRGB979/)</span></li>
+<li data-pair="2"><strong lang="zh-Hant">位置：結構化資料（Book）</strong><strong lang="en">Where: structured data (Book)</strong><span class="ba was"><b>Before</b>"genre": "Self-help",</span><span class="ba now"><b>After</b>"genre": "Self-help", "sameAs": ["https://www.amazon.com/New-Emotional-Intelligence-Travis-Bradberry/dp/B0DVRGB979/"],</span></li>
+</ul>
+<div class="links"><a href="/pending/the-new-emotional-intelligence.html" target="_blank" rel="noopener">Preview</a><a href="/the-new-emotional-intelligence.html" target="_blank" rel="noopener">Live version</a></div>
+</div>
+
+<div class="item" data-item="About: speaking invitations by referral only" data-type="update" data-page="About" data-page-zh="關於我們" data-status="review">
+<h3><span lang="zh-Hant">About 頁：說明演講只接受熟人介紹</span><span lang="en">About: speaking invitations by referral only</span></h3>
+<p lang="zh-Hant">來自您 12 月 5 日對第 4 題的回覆（Travis 只接受朋友介紹的演講邀約，不接受 email 邀請）。有人在 Google 搜尋「travis bradberry speaker」（40 次曝光）和「travis bradberry speaking fee」（33 次曝光），About 頁常見問題「他有沒有做主題演講？」現在只列出客戶名單，沒說怎麼邀請。這裡在那個回答後面加一句說明，常見問題的結構化資料也一樣更新，讓 AI 回答「怎麼請他演講」時說法正確。</p>
+<p lang="en">From your Dec 5 answer to question 4 (Travis only accepts speaking invitations through a friend's referral, not by email). People search Google for "travis bradberry speaker" (40 impressions) and "travis bradberry speaking fee" (33 impressions); the About FAQ "Does Dr. Travis Bradberry give keynote speeches?" lists clients but never says how invitations work. This adds one sentence to that answer (and the same in the FAQ structured data), so AI gives the right answer when asked how to book him.</p>
+<ul>
+<li><strong lang="zh-Hant">位置：About 頁常見問題「Does Dr. Travis Bradberry give keynote speeches?」</strong><strong lang="en">Where: About FAQ "Does Dr. Travis Bradberry give keynote speeches?"</strong><span class="ba was"><b>Before</b>Yes. Dr. Bradberry's keynotes and clients include AT&amp;T, Salesforce, Microsoft, Intel, Coca-Cola, Wells Fargo, The Global Leadership Summit, The Fortune Growth Summit, and The Conference Board: Learning from Legends.</span><span class="ba now"><b>After</b>Yes. Dr. Bradberry's keynotes and clients include AT&amp;T, Salesforce, Microsoft, Intel, Coca-Cola, Wells Fargo, The Global Leadership Summit, The Fortune Growth Summit, and The Conference Board: Learning from Legends. He accepts speaking invitations only through a personal referral from someone he knows, so he does not take speaking requests by email.</span></li>
+</ul>
+<div class="links"><a href="/pending/about.html" target="_blank" rel="noopener">Preview</a><a href="/about.html#faq" target="_blank" rel="noopener">Live version</a></div>
 </div>
 
 </div>

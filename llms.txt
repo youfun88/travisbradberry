@@ -29,6 +29,7 @@ This site is the official home of Dr. Travis Bradberry and his book *The New Emo
 - [About](https://www.travisbradberry.com/about.html): Full biography, credentials, press coverage, and speaking/client history.
 - [How to Improve Your Emotional Intelligence](https://www.travisbradberry.com/how-to-improve-emotional-intelligence.html): Practical steps for each of the four core skills (self-awareness, self-management, social awareness, relationship management), where to start, and an FAQ.
 - [Emotional Intelligence at Work](https://www.travisbradberry.com/emotional-intelligence-at-work.html): Why EQ matters for your career and leadership, how to use the four core skills with your team, and an FAQ.
+- [What Is Emotional Intelligence? EQ vs IQ Explained](https://www.travisbradberry.com/what-is-emotional-intelligence.html): What EQ is, its four core skills, how it differs from IQ, whether it can be learned, and how to measure it.
 
 ## Contact
 
