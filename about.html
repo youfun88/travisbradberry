@@ -87,7 +87,12 @@
       "description": "A leading provider of emotional intelligence training and emotional intelligence trainer certification.",
       "sameAs": ["https://leadx.org/emotional-intelligence-training/", "https://leadx.org/eq-certification/"]
     },
-    "knowsAbout": ["Emotional intelligence", "EQ", "Psychology", "Leadership", "Neuroscience"],
+    "knowsAbout": [
+      { "@type": "DefinedTerm", "@id": "https://www.travisbradberry.com/#emotional-intelligence", "name": "Emotional intelligence", "alternateName": "EQ", "sameAs": ["https://en.wikipedia.org/wiki/Emotional_intelligence"] },
+      "Self-awareness", "Self-management", "Social awareness", "Relationship management",
+      "Psychology", "Leadership", "Neuroscience"
+    ],
+    "mainEntityOfPage": { "@id": "https://www.travisbradberry.com/about.html#profile" },
     "sameAs": ["https://www.linkedin.com/in/travisbradberry", "https://www.instagram.com/drtravisbradberry/", "https://www.wikidata.org/wiki/Q17986043"]
   }
   </script>
@@ -96,11 +101,30 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "ProfilePage",
+        "@id": "https://www.travisbradberry.com/about.html#profile",
+        "url": "https://www.travisbradberry.com/about.html",
+        "name": "Who Is Dr. Travis Bradberry? Emotional Intelligence Author",
+        "inLanguage": "en",
+        "mainEntity": { "@id": "https://www.travisbradberry.com/#travis" },
+        "relatedLink": [
+          "https://www.travisbradberry.com/the-new-emotional-intelligence.html",
+          "https://www.travisbradberry.com/emotional-intelligence-2-0-vs-the-new-emotional-intelligence.html",
+          "https://www.travisbradberry.com/articles/"
+        ]
+      },
+      {
         "@type": "Book",
         "@id": "https://www.travisbradberry.com/#book",
         "name": "The New Emotional Intelligence",
         "url": "https://www.travisbradberry.com/the-new-emotional-intelligence.html",
-        "author": { "@id": "https://www.travisbradberry.com/#travis" }
+        "author": { "@id": "https://www.travisbradberry.com/#travis" },
+        "isbn": "9798218589660",
+        "bookFormat": "https://schema.org/Hardcover",
+        "numberOfPages": 368,
+        "datePublished": "2025-05-13",
+        "publisher": { "@type": "Organization", "name": "Bruyere Publishing" },
+        "inLanguage": "en"
       },
       {
         "@type": "Book",
@@ -109,7 +133,9 @@
         "author": [
           { "@id": "https://www.travisbradberry.com/#travis" },
           { "@type": "Person", "name": "Jean Greaves" }
-        ]
+        ],
+        "sameAs": ["https://www.wikidata.org/wiki/Q5373771"],
+        "inLanguage": "en"
       }
     ]
   }
@@ -130,6 +156,14 @@
   "@type": "FAQPage",
   "@id": "https://www.travisbradberry.com/about.html#faq",
   "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Dr. Travis Bradberry an emotional intelligence expert?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Dr. Travis Bradberry is the world's bestselling emotional intelligence author, with over 5 million books sold in more than 150 countries. He wrote The New Emotional Intelligence, coauthored Emotional Intelligence 2.0 with Jean Greaves, holds a dual Ph.D. in Clinical and Industrial-Organizational psychology, and serves as the Chief People Scientist at LEADx."
+      }
+    },
     {
       "@type": "Question",
       "name": "What are Dr. Travis Bradberry's credentials?",
@@ -222,11 +256,19 @@
       <div class="wrap">
         <div class="bio-prose reveal">
           <h2 class="bio-q">Who is Dr. Travis Bradberry?</h2>
-          <p class="lead">Dr. Travis Bradberry is the award-winning author of the #1 bestselling book, <em>The New Emotional Intelligence</em>.</p>
+          <p class="lead">Dr. Travis Bradberry is the award-winning author of the #1 bestselling book, <em>The New Emotional Intelligence</em>. He is also the coauthor, with Jean Greaves, of the massive bestseller <em>Emotional Intelligence 2.0</em>.</p>
           <p>As the <strong>world's bestselling emotional intelligence author</strong>, his work has sold <strong>over 5 million books</strong> and is available in <strong>more than 150 countries</strong>. He applies the latest breakthroughs in psychology and neuroscience to help people everywhere develop their emotional intelligence.</p>
           <p>Dr. Bradberry is a <strong>LinkedIn Top Voice with 2.6 million followers</strong>, and his work has been covered by TIME, The Wall Street Journal, USA Today, Bloomberg BusinessWeek, Fortune, Forbes, Fast Company, The Washington Post, and The Harvard Business Review.</p>
           <p>He has spoken to and worked with organizations including AT&amp;T, Salesforce, Microsoft, Intel, Coca-Cola, and Wells Fargo, as well as at The Global Leadership Summit, The Fortune Growth Summit, and The Conference Board: Learning from Legends.</p>
           <p>Travis serves as the Chief People Scientist at LEADx, a leading provider of <a href="https://leadx.org/emotional-intelligence-training/" target="_blank" rel="noopener">emotional intelligence training</a> and <a href="https://leadx.org/eq-certification/" target="_blank" rel="noopener">emotional intelligence trainer certification</a>.</p>
+
+          <h2 class="bio-q" id="at-a-glance">Dr. Travis Bradberry at a glance</h2>
+          <p><strong>Known for:</strong> emotional intelligence (EQ) and its four core skills: self-awareness, self-management, social awareness, and relationship management.</p>
+          <p><strong>Books:</strong> author of <a href="the-new-emotional-intelligence.html"><em>The New Emotional Intelligence</em></a> (Bruyere Publishing, May 13, 2025) and coauthor, with Jean Greaves, of <em>Emotional Intelligence 2.0</em>. <a href="emotional-intelligence-2-0-vs-the-new-emotional-intelligence.html">How the two books compare</a>.</p>
+          <p><strong>Reach:</strong> over 5 million books sold in more than 150 countries, 2.6 million LinkedIn followers, and more than 1 million newsletter subscribers.</p>
+          <p><strong>Education:</strong> a dual Ph.D. in Clinical and Industrial-Organizational psychology, and a Bachelor of Science in Clinical Psychology from UC San Diego.</p>
+          <p><strong>Role:</strong> Chief People Scientist at LEADx.</p>
+          <p><strong>Writing:</strong> a free weekly newsletter on emotional intelligence, with <a href="/articles/">recent articles</a> and free guides such as <a href="what-is-emotional-intelligence.html">What Is Emotional Intelligence?</a> and <a href="how-to-improve-emotional-intelligence.html">How to Improve Your Emotional Intelligence</a>.</p>
         </div>
       </div>
     </section>
@@ -307,6 +349,12 @@
         </div>
         <div class="faq reveal">
           <details class="faq-item" open>
+            <summary>Is Dr. Travis Bradberry an emotional intelligence expert?</summary>
+            <div class="faq-a">
+              <p>Yes. Dr. Travis Bradberry is the world's bestselling emotional intelligence author, with over 5 million books sold in more than 150 countries. He wrote <em>The New Emotional Intelligence</em>, coauthored <em>Emotional Intelligence 2.0</em> with Jean Greaves, holds a dual Ph.D. in Clinical and Industrial-Organizational psychology, and serves as the Chief People Scientist at LEADx.</p>
+            </div>
+          </details>
+          <details class="faq-item">
             <summary>What are Dr. Travis Bradberry's credentials?</summary>
             <div class="faq-a">
               <p>Dr. Bradberry holds a dual Ph.D. in Clinical and Industrial-Organizational psychology and a Bachelor of Science in Clinical Psychology from UC San Diego.</p>
