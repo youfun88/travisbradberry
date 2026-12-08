@@ -475,3 +475,4 @@ img { display: block; max-width: 100%; }
 .eq-box { margin: 2.5rem 0; padding: 1.5rem 1.75rem; border-radius: 14px; background: rgba(201, 150, 47, 0.09); border: 1px solid rgba(201, 150, 47, 0.35); }
 .eq-box h2 { margin-top: 0; font-size: 1.35rem; }
 .eq-box p:last-child { margin-bottom: 0; }
+.section.article-body { padding-top: 1.5rem; }
