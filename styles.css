@@ -463,3 +463,15 @@ img { display: block; max-width: 100%; }
 .book-page .bio-prose h2 { font-family: var(--serif); font-weight: 600; font-size: clamp(1.5rem, 3vw, 2rem); color: var(--navy-deep); margin: 2.6rem 0 1rem; }
 .book-page .bio-prose ul { margin: 0 0 1.3rem 1.2rem; color: var(--ink-soft); font-size: 1.1rem; }
 .book-page .bio-prose li { margin-bottom: 0.6rem; }
+
+/* Articles (newsletter archive) */
+.article-list { list-style: none; padding: 0; margin: 0 0 2rem; }
+.article-list li { padding: 1.5rem 0; border-bottom: 1px solid rgba(24, 29, 58, 0.12); }
+.article-list li:first-child { padding-top: 0; }
+.article-list h2 { margin: 0 0 .25rem; }
+.article-list h2 a { text-decoration: none; }
+.article-list h2 a:hover, .article-list h2 a:focus-visible { text-decoration: underline; }
+.bio-prose blockquote { margin: 1.25rem 0; padding: .25rem 0 .25rem 1.25rem; border-left: 3px solid var(--gold, #c9a24a); font-style: italic; }
+.eq-box { margin: 2.5rem 0; padding: 1.5rem 1.75rem; border-radius: 14px; background: rgba(201, 150, 47, 0.09); border: 1px solid rgba(201, 150, 47, 0.35); }
+.eq-box h2 { margin-top: 0; font-size: 1.35rem; }
+.eq-box p:last-child { margin-bottom: 0; }
