@@ -262,6 +262,13 @@ img { display: block; max-width: 100%; }
   background: linear-gradient(135deg, var(--gold-soft), var(--teal));
   opacity: 0.4;
 }
+/* Book page hero: the cover is a transparent 3D book, show all of it (no photo frame, crop or color block). 2026-12-20 */
+.about-photo.book-cover-photo img {
+  aspect-ratio: auto; object-fit: contain;
+  border: 0; border-radius: 0; box-shadow: none;
+  filter: drop-shadow(0 22px 28px rgba(22, 27, 51, 0.22));
+}
+.about-photo.book-cover-photo::after { display: none; }
 .block h2 { margin-bottom: 1.1rem; }
 .block p { color: var(--ink-soft); margin-bottom: 1.1rem; font-size: 1.05rem; }
 .block p strong { color: var(--ink); font-weight: 600; }
