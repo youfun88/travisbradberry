@@ -38,7 +38,7 @@
   <!-- Preload the LCP hero image (headshot) -->
   <link rel="preload" as="image" type="image/webp" fetchpriority="high" href="assets/img/travis-headshot.webp" />
 
-  <!-- Self-hosted fonts (no third-party requests) — preload the above-the-fold faces -->
+  <!-- Self-hosted fonts (no third-party requests); preload the above-the-fold faces -->
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/fraunces-normal-latin.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-normal-latin.woff2" crossorigin />
   <link rel="stylesheet" href="assets/fonts.css" />
@@ -160,6 +160,14 @@
   "mainEntity": [
     {
       "@type": "Question",
+      "name": "Who is Dr. Travis Bradberry?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dr. Travis Bradberry is the award-winning author of the #1 bestselling book, The New Emotional Intelligence. He is also the coauthor, with Jean Greaves, of the massive bestseller Emotional Intelligence 2.0. As the world's bestselling emotional intelligence author, his work has sold over 5 million books and is available in more than 150 countries. He applies the latest breakthroughs in psychology and neuroscience to help people everywhere develop their emotional intelligence."
+      }
+    },
+    {
+      "@type": "Question",
       "name": "Is Dr. Travis Bradberry an emotional intelligence expert?",
       "acceptedAnswer": {
         "@type": "Answer",
@@ -209,7 +217,7 @@
 
   <!-- NAV -->
   <header class="nav" id="top">
-    <a class="brand" href="index.html" aria-label="Dr. Travis Bradberry — home">
+    <a class="brand" href="index.html" aria-label="Dr. Travis Bradberry, home">
       <img src="assets/logo.svg" alt="" width="40" height="40" />
       <span class="brand-text">
         <span class="brand-name">Travis Bradberry</span>
