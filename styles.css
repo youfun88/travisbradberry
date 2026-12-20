@@ -712,3 +712,53 @@ body:has(.article-list) .about-hero .lead { max-width: 44rem; }
 .book-table th { font-weight: 600; }
 .table-scroll { overflow-x: auto; }
 .bio-prose .book-facts { font-size: .95rem; opacity: .85; }
+
+/* ---------- Home: book extras as link cards, guide links, popular articles (2026-12-20) ---------- */
+.book-intro-cta { margin-top: 1.8rem; }
+.book-intro .book-intro-cta .btn { font-size: 1rem; color: var(--navy-deep); border-color: rgba(201, 150, 47, 0.55); }
+.features-head { text-align: center; margin: 4.5rem 0 2rem; }
+.features-head .kicker { margin-bottom: 0.4rem; }
+.features-head h3 { font-family: var(--serif); font-weight: 600; font-size: 1.6rem; color: var(--navy-deep); }
+.features-head + .features { margin-top: 0; }
+.feature-link {
+  display: flex; flex-direction: column; color: inherit;
+  transition: transform 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out), border-color 0.25s ease;
+}
+.feature-link p { flex: 1; }
+.feature-more {
+  margin-top: 1.2rem; font-size: 0.95rem; font-weight: 600; color: var(--gold-ink);
+  display: inline-flex; align-items: center; gap: 0.35rem;
+}
+.feature-more span { transition: transform 0.3s var(--ease-out); }
+.feature-link:hover { transform: translateY(-4px); box-shadow: var(--shadow-lift); border-color: rgba(201, 150, 47, 0.5); }
+.feature-link:hover .feature-more, .feature-link:focus-visible .feature-more { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.feature-link:hover .feature-more span, .feature-link:focus-visible .feature-more span { transform: translateX(3px); }
+.feature-link:focus-visible { outline: 2px solid var(--gold-ink); outline-offset: 3px; }
+.skill { display: flex; flex-direction: column; }
+.skill p { flex: 1; }
+.skill-guide {
+  margin-top: 1rem; font-size: 0.86rem; font-weight: 600; color: var(--gold-ink);
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+  text-decoration-color: rgba(201, 150, 47, 0.5);
+}
+.skill-guide:hover { color: var(--navy-deep); text-decoration-color: var(--gold); }
+.popular { max-width: 46rem; margin: 2.5rem auto 0; }
+.popular-head { font-family: var(--serif); font-weight: 600; font-size: 1.4rem; color: var(--navy-deep); margin-bottom: 1rem; }
+.popular-list { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 2.4rem; }
+.popular-list li { break-inside: avoid; padding: 0.55rem 0; border-bottom: 1px solid var(--line-soft); font-size: 1rem; }
+.popular-list a {
+  color: var(--navy-deep); text-decoration: underline; text-decoration-thickness: 1px;
+  text-underline-offset: 3px; text-decoration-color: rgba(201, 150, 47, 0.6);
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+.popular-list a:hover { color: var(--gold-ink); text-decoration-color: var(--gold); }
+#strategies, #video-coaching { scroll-margin-top: 9rem; }
+@media (max-width: 760px) {
+  .popular-list { columns: 1; }
+  .feature-link:hover { transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .feature-link:hover { transform: none; }
+  .feature-more span { transition: none; }
+}
+.popular + .bio-prose { margin-top: 1.6rem; }
