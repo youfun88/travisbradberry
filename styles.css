@@ -705,3 +705,10 @@ body:has(.article-list) .about-hero .lead { max-width: 44rem; }
   .btn-gold::after { display: none; }
   .article-list li:hover { transform: none; }
 }
+
+/* Book tables (books.html, best-books-on-emotional-intelligence.html) */
+.book-table { width: 100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: .95rem; }
+.book-table th, .book-table td { text-align: left; padding: .55rem .6rem; border-bottom: 1px solid rgba(24,29,58,.12); vertical-align: top; }
+.book-table th { font-weight: 600; }
+.table-scroll { overflow-x: auto; }
+.bio-prose .book-facts { font-size: .95rem; opacity: .85; }
