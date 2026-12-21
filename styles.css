@@ -915,4 +915,185 @@ body:has(.article-list) .about-hero .lead { max-width: 44rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .book-links .bl-arrow { transition: none; }
+   INNER PAGES + ARTICLE TEMPLATE (2026-12-21)
+   Page-scoped: guide pages, book pages, About, Speaking and /articles/.
+   Global base rules, nav and footer live above; do not move these there.
+   ===================================================================== */
+
+/* ---------- page head: breadcrumb lines up with the text column ---------- */
+.book-page .about-hero .breadcrumb { max-width: calc(42rem + 3.2rem); }
+.book-page .about-hero .bio-prose { max-width: 42rem; }
+body.book-page:has(.about-hero-grid) .about-hero .breadcrumb { max-width: var(--max); }
+.book-page .about-hero .bio-prose h1 { text-wrap: balance; }
+.page-updated {
+  margin-top: 0.35rem; font-size: 0.88rem; color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
+.about-hero .page-updated { margin-top: 0.35rem; font-size: 0.88rem; color: var(--ink-faint); }
+/* the direct answer under the H1: quotable, but lighter than a second headline */
+.book-page .about-hero .bio-prose p.lead {
+  font-size: clamp(1.18rem, 2.2vw, 1.32rem); line-height: 1.5;
+  margin-top: 1.4rem; padding-top: 1.3rem; border-top: 1px solid var(--line);
+  text-wrap: pretty;
+}
+body:has(.article-body) .about-hero .role + .lead { border-top: 0; }
+/* less dead air between the page head and the first section */
+.book-page .about-hero + .section { padding-top: 2.75rem; }
+
+/* ---------- long-form rhythm ---------- */
+.book-page .section:not(.alt) .bio-prose { max-width: 42rem; }
+.book-page .section:not(.alt) .bio-prose p,
+.book-page .section:not(.alt) .bio-prose li { line-height: 1.72; text-wrap: pretty; }
+.book-page .section:not(.alt) .bio-prose h2 {
+  font-size: clamp(1.45rem, 2.6vw, 1.8rem); line-height: 1.22; letter-spacing: -0.012em;
+  margin: 3rem 0 0.9rem; text-wrap: balance; scroll-margin-top: 6rem;
+}
+.book-page .section:not(.alt) .bio-prose > h2:first-child { margin-top: 0; }
+.book-page .bio-prose ul li::marker { color: var(--gold); }
+
+/* ---------- book tables (books, best-books) ---------- */
+.book-page .table-scroll {
+  margin: 1.2rem 0 2rem; border: 1px solid var(--line); border-radius: 12px;
+  background: var(--card);
+}
+.book-page .book-table { margin: 0; font-size: 0.97rem; }
+.book-page .book-table th {
+  font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--ink-faint); background: var(--paper-2); padding: 0.75rem 1rem;
+}
+.book-page .book-table td { padding: 0.85rem 1rem; color: var(--ink-soft); border-bottom-color: var(--line-soft); }
+.book-page .book-table tbody tr:last-child td { border-bottom: 0; }
+.book-page .book-table td:first-child { color: var(--ink); }
+.book-page .book-table td a { font-weight: 600; color: var(--navy-deep); }
+.book-page .book-table .book-facts { display: inline-block; margin-top: 0.15rem; font-size: 0.86rem; opacity: 1; color: var(--ink-faint); }
+.book-page .book-table td:nth-child(2):not(:last-child) { font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 560px) {
+  /* stack rows so nothing scrolls sideways on a phone */
+  .book-page .book-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .book-page .book-table, .book-page .book-table tbody, .book-page .book-table tr, .book-page .book-table td { display: block; width: 100%; }
+  .book-page .book-table tr { padding: 0.85rem 1rem; border-bottom: 1px solid var(--line-soft); }
+  .book-page .book-table tbody tr:last-child { border-bottom: 0; }
+  .book-page .book-table td { padding: 0; border: 0; }
+  .book-page .book-table td + td { margin-top: 0.3rem; font-size: 0.92rem; }
+  .book-page .book-table tr:has(td:nth-child(3)) td + td { display: inline; }
+  .book-page .book-table tr:has(td:nth-child(3)) td:nth-child(3)::before { content: " \00B7  "; color: var(--ink-faint); }
+  .book-page .book-table td:nth-child(2):not(:last-child) { white-space: normal; }
+}
+
+/* ---------- book entries (books, best-books): each one reads as a unit ---------- */
+#all-books .bio-prose h2[id],
+#list .bio-prose h2[id] {
+  margin-top: 2.6rem; padding-top: 2.2rem; border-top: 1px solid var(--line);
+  font-size: clamp(1.3rem, 2.3vw, 1.6rem);
+}
+#all-books .bio-prose h2[id] em,
+#list .bio-prose h2[id] em { font-style: normal; }
+#all-books .bio-prose h2[id] + .book-facts,
+#list .bio-prose h2[id] + .book-facts {
+  margin: -0.4rem 0 1rem; font-size: 0.92rem; opacity: 1; color: var(--ink-faint);
+}
+#all-books .bio-prose p > strong:first-child,
+#list .bio-prose p > strong:first-child {
+  display: block; margin-bottom: 0.1rem;
+  font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal-ink);
+}
+
+/* ---------- next step: the book, plus related answer pages ---------- */
+.next-step {
+  display: grid; grid-template-columns: 7.5rem 1fr; gap: 0 1.8rem; align-items: start;
+  margin: 3.5rem 0 0; padding: 1.8rem;
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.next-step-wide { max-width: 46rem; margin: 3.5rem auto 0; }
+.next-step-cover {
+  width: 100%; height: auto; border-radius: 4px;
+  box-shadow: 0 16px 28px -16px rgba(24, 29, 58, 0.55);
+}
+.next-step-kicker {
+  font-size: 0.78rem !important; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--gold-ink) !important; margin: 0 0 0.4rem !important;
+}
+.book-page .section .bio-prose .next-step h2,
+.next-step h2 {
+  margin: 0 0 0.6rem; padding: 0; border: 0;
+  font-family: var(--serif); font-weight: 600; color: var(--navy-deep);
+  font-size: clamp(1.3rem, 2.4vw, 1.55rem); line-height: 1.25;
+}
+.next-step h2 em { font-style: italic; }
+.next-step-body p { font-size: 1rem; line-height: 1.6; color: var(--ink-soft); margin: 0 0 1.1rem; }
+.next-step .next-step-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 0; }
+.bio-prose .next-step .btn, .next-step .btn { text-decoration: none; min-height: 44px; }
+.bio-prose .next-step .btn-primary { color: #fff; }
+.bio-prose .next-step .btn-primary:hover { color: #fff; }
+.next-step .btn-ghost { background: var(--paper); }
+.book-page .bio-prose .next-step-related,
+.next-step-related {
+  grid-column: 1 / -1; list-style: none; margin: 1.6rem 0 0; padding: 1.1rem 0 0;
+  border-top: 1px solid var(--line-soft);
+  display: grid; grid-template-columns: 1fr; gap: 0;
+}
+.next-step-links .next-step-related { grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); column-gap: 1.6rem; }
+.book-page .bio-prose .next-step-related li { margin: 0; font-size: 0.97rem; }
+.next-step-related li::marker { content: none; }
+.bio-prose .next-step-related a, .next-step-related a {
+  display: flex; align-items: center; justify-content: flex-start; gap: 0.5rem;
+  min-height: 44px; padding: 0.35rem 0;
+  color: var(--navy-deep); font-weight: 600; font-size: 0.97rem; line-height: 1.35;
+  text-decoration: none;
+}
+.next-step-related a::after { content: "\2192"; color: var(--gold-ink); transition: transform 0.3s var(--ease-out); }
+.bio-prose .next-step-related a:hover { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.next-step-related a:hover::after { transform: translateX(3px); }
+.next-step-links { display: block; padding: 1.4rem 1.8rem 1.2rem; }
+.next-step-links .next-step-related { margin-top: 0.4rem; padding-top: 0; border-top: 0; }
+@media (max-width: 560px) {
+  .next-step { grid-template-columns: 4.6rem 1fr; gap: 0 1.1rem; padding: 1.3rem; }
+  .next-step-body { display: contents; }
+  .next-step-cover { grid-column: 1; grid-row: 1 / span 2; }
+  .next-step .next-step-kicker, .book-page .section .bio-prose .next-step h2 { grid-column: 2; }
+  .next-step-body p:not(.next-step-kicker) { grid-column: 1 / -1; }
+  .next-step-body p:not(.next-step-kicker):not(.next-step-actions) { margin-top: 1rem; }
+  .next-step .next-step-actions .btn { flex: 1 1 auto; justify-content: center; }
+  .next-step-links { padding: 1.2rem 1.3rem 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .next-step-related a::after { transition: none; }
+}
+
+/* ---------- FAQ blocks on inner pages ---------- */
+.book-page #faq .faq-item summary { min-height: 44px; }
+.book-page #faq .faq-a p { line-height: 1.7; }
+
+/* ---------- article template (/articles/*.html, generated) ---------- */
+/* eyebrow holds "Newsletter · date": let it wrap as one line of text, not flex columns */
+body:has(.article-body) .about-hero .eyebrow { display: block; }
+body:has(.article-body) .about-hero .eyebrow time { white-space: nowrap; }
+body:has(.article-body) .about-hero .eyebrow::before { vertical-align: middle; margin: -0.2em 0.7rem 0 0; }
+body:has(.article-body) .about-hero .role + .lead { font-family: var(--font); color: var(--ink); }
+body:has(.article-body) .about-hero .role + .lead strong {
+  display: block; margin-bottom: 0.25rem; font-family: var(--font);
+  font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-ink);
+}
+.article-body .bio-prose > p > strong:first-child { color: var(--navy-deep); }
+.article-body .bio-prose h2 { font-size: clamp(1.4rem, 2.5vw, 1.7rem); }
+.article-body .eq-box { background: var(--card); border-color: var(--line); border-top: 3px solid var(--gold); border-radius: 4px 4px var(--radius) var(--radius); }
+.article-body .eq-box h2 { font-size: 1.25rem; }
+/* "About the author" and "More articles" close the piece: set them apart from the text */
+.book-page .section:not(.alt).article-body .bio-prose .eq-box h2 { margin-top: 0; }
+.book-page .section:not(.alt).article-body .bio-prose .eq-box ~ h2 { font-size: 1.3rem; margin-top: 2.4rem; }
+.book-page .section:not(.alt).article-body .bio-prose .eq-box + h2 { margin-top: 3.5rem; padding-top: 2.2rem; border-top: 1px solid var(--line); }
+.article-body .bio-prose .eq-box ~ h2 + p,
+.article-body .bio-prose .eq-box ~ h2 + p + p { font-size: 1rem; line-height: 1.7; }
+.article-body .bio-prose p.fineprint { font-size: 0.9rem; line-height: 1.6; color: var(--ink-faint); }
+.book-page .article-body .bio-prose .eq-box ~ ul { list-style: none; margin: 0 0 1.4rem; border-top: 1px solid var(--line-soft); }
+.book-page .article-body .bio-prose .eq-box ~ ul li { margin: 0; border-bottom: 1px solid var(--line-soft); font-size: 1rem; }
+.article-body .eq-box ~ ul li a {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  min-height: 44px; padding: 0.5rem 0; text-decoration: none; color: var(--navy-deep); font-weight: 600;
+}
+.article-body .eq-box ~ ul li a::after { content: "\2192"; color: var(--gold-ink); transition: transform 0.3s var(--ease-out); }
+.article-body .eq-box ~ ul li a:hover { text-decoration: underline; text-decoration-color: var(--gold); }
+.article-body .eq-box ~ ul li a:hover::after { transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) {
+  .article-body .eq-box ~ ul li a::after { transition: none; }
 }
