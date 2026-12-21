@@ -951,6 +951,9 @@ body:has(.article-list) .about-hero .lead { max-width: 44rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   .book-links .bl-arrow { transition: none; }
+}
+
+/* =====================================================================
    INNER PAGES + ARTICLE TEMPLATE (2026-12-21)
    Page-scoped: guide pages, book pages, About, Speaking and /articles/.
    Global base rules, nav and footer live above; do not move these there.
