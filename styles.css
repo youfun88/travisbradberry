@@ -17,8 +17,8 @@
   --ease-out: cubic-bezier(.16, 1, .3, 1);
   --radius: 16px;
   --max: 1140px;
-  --font: 'Inter', system-ui, -apple-system, sans-serif;
-  --serif: 'Fraunces', Georgia, serif;
+  --font: 'Inter', 'Inter Fallback', system-ui, -apple-system, sans-serif;
+  --serif: 'Fraunces', 'Fraunces Fallback', Georgia, serif;
   --shadow-lift: 0 30px 60px -28px rgba(24, 29, 58, 0.45);
 }
 
