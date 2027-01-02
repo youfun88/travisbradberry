@@ -1136,3 +1136,35 @@ body:has(.article-body) .about-hero .role + .lead strong {
 @media (prefers-reduced-motion: reduce) {
   .article-body .eq-box ~ ul li a::after { transition: none; }
 }
+
+/* ---------- article ending: book cover to Amazon, then author card (2027-01-02, modelled on the newsletter) ---------- */
+.author-book { margin: 2rem 0; text-align: center; }
+.author-book-cover { display: block; width: 200px; margin: 0 auto; }
+.author-book-cover img {
+  width: 100%; height: auto;
+  filter: drop-shadow(-6px 12px 16px rgba(24, 29, 58, 0.3));
+  transition: transform 0.4s var(--ease-out);
+}
+.author-book-cover:hover img { transform: translateY(-4px); }
+.bio-prose .author-book-link {
+  display: inline-flex; align-items: center; min-height: 44px; margin-top: 0.9rem;
+  font-size: 1.06rem; font-weight: 600; color: var(--navy-deep);
+}
+.article-body .bio-prose .author-book + p { font-size: 1rem; line-height: 1.7; }
+.author-card { margin: 2.4rem 0 0; text-align: center; }
+.author-photo {
+  width: 120px; height: 120px; margin: 0 auto 0.9rem; object-fit: cover;
+  border-radius: 50%; border: 3px solid var(--gold);
+}
+.article-body .bio-prose .author-card p { margin: 0; font-size: 1rem; line-height: 1.6; }
+.article-body .bio-prose .author-card .author-name {
+  font-family: var(--serif); font-weight: 600; font-size: 1.35rem; color: var(--navy-deep);
+}
+.author-card .author-signup a { display: inline-flex; align-items: center; min-height: 44px; }
+.author-card .author-follow { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0 1rem; }
+.author-follow a { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; }
+.author-follow img { width: 22px; height: 22px; }
+#subscribe { scroll-margin-top: 5rem; }
+@media (prefers-reduced-motion: reduce) {
+  .author-book-cover:hover img { transform: none; }
+}
