@@ -1156,7 +1156,9 @@ body:has(.article-body) .about-hero .role + .lead strong {
   width: 120px; height: 120px; margin: 0 auto 0.9rem; object-fit: cover;
   border-radius: 50%; border: 3px solid var(--gold);
 }
+.book-page .bio-prose .author-card p,
 .article-body .bio-prose .author-card p { margin: 0; font-size: 1rem; line-height: 1.6; }
+.book-page .bio-prose .author-card .author-name,
 .article-body .bio-prose .author-card .author-name {
   font-family: var(--serif); font-weight: 600; font-size: 1.35rem; color: var(--navy-deep);
 }
