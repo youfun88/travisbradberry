@@ -1187,3 +1187,8 @@ body:has(.article-body) .about-hero .role + .lead strong {
 @media (prefers-reduced-motion: reduce) {
   .author-book-cover:hover img { transform: none; }
 }
+
+/* Numbered steps in guide pages: same size, color and indent as the bullet lists */
+.book-page .bio-prose ol { padding-left: 1.5rem; margin: 0 0 1.4rem; color: var(--ink-soft); }
+.book-page .bio-prose ol li { font-size: 1.05rem; line-height: 1.75; margin-bottom: 0.5rem; }
+.book-page .bio-prose ol li::marker { color: var(--ink); font-weight: 600; }
