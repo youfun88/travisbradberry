@@ -1037,6 +1037,23 @@ body:has(.article-body) .about-hero .role + .lead { border-top: 0; }
   font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal-ink);
 }
 
+/* side-by-side table (2.0 vs the new book): stays a table on phones */
+.book-page .compare-table td:nth-child(n):not(:first-child) { white-space: normal; }
+.book-page .compare-table tbody th { font-size: 0.92rem; font-weight: 600; padding: 0.85rem 1rem; border-bottom: 1px solid var(--line-soft); background: none; text-transform: none; letter-spacing: 0; color: var(--ink); }
+.book-page .compare-table tbody tr:last-child th { border-bottom: 0; }
+@media (max-width: 620px) {
+  .book-page .compare-table { display: table; table-layout: fixed; }
+  .book-page .compare-table thead { position: static; width: auto; height: auto; clip: auto; display: table-header-group; }
+  .book-page .compare-table tbody { display: table-row-group; }
+  .book-page .compare-table tr { display: table-row; }
+  .book-page .compare-table th, .book-page .compare-table tbody th, .book-page .compare-table td,
+  .book-page .compare-table tr:has(td:nth-child(3)) td + td { display: table-cell; width: auto; padding: 0.7rem 0.5rem; font-size: 0.86rem; overflow-wrap: break-word; border-bottom: 1px solid var(--line-soft); }
+  .book-page .compare-table tr:has(td:nth-child(3)) td:nth-child(3)::before { content: none; }
+  .book-page .compare-table thead th { font-size: 0.72rem; letter-spacing: 0.02em; }
+  .book-page .compare-table th:first-child { width: 5.6rem; }
+  .book-page .compare-table tbody tr:last-child > * { border-bottom: 0; }
+}
+
 /* ---------- next step: the book, plus related answer pages ---------- */
 .next-step {
   display: grid; grid-template-columns: 7.5rem 1fr; gap: 0 1.8rem; align-items: start;
